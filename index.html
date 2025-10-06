@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simon Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Tela inicial de escolha -->
+    <div id="menu-screen">
+      <h1>Simon Game</h1>
+      <h2>Escolha a dificuldade</h2>
+      <div class="difficulty-buttons">
+        <button class="difficulty" data-size="2">Fácil (2x2)</button>
+        <button class="difficulty" data-size="3">Médio (3x3)</button>
+        <button class="difficulty" data-size="4">Difícil (4x4)</button>
+      </div>
+    </div>
+
+    <!-- Tela do jogo -->
+    <div id="game-screen" class="hidden">
+      <h1>Simon Game</h1>
+      <div id="timer-card">
+        <span id="timer">Tempo</span>
+      </div>
+      <div id="game-board"></div>
+      <button id="start-btn">Iniciar Jogo</button>
+      <div id="message"></div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
